@@ -1,0 +1,8 @@
+{
+  "name": "Remix: TaniConnect • WojaKopi",
+  "description": "Platform ekosistem kopi Indonesia yang menghubungkan petani, mitra, dan pembeli secara langsung untuk transaksi transparan, edukasi literasi keuangan, dan peningkatan kualitas komoditas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
